@@ -1,0 +1,760 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar-main-section {
+    border-bottom: 1px solid rgb(238, 238, 238);
+}
+
+.navbar-social-wrapper i {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.navbar-brand{
+  color: #b76e79;
+}
+
+.btn-login{
+  background: linear-gradient(to right, #b76e79, #d4af37);
+  color: white;
+}
+
+/* HERO */
+.hero-bg-section {
+    position: relative;
+    height: 90vh;
+    background: url('./Image/background/wedding1.avif') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Dark overlay for readability */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Content on top */
+.hero-content {
+    position: relative;
+    color: white;
+    z-index: 2;
+    padding: 20px;
+}
+
+/* Title */
+.hero-brand-title {
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Main Heading */
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+/* Button */
+.hero-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    background: linear-gradient(to right, #b76e79, #d4af37);
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* TAILOR STRIP */
+.tailor-strip-section {
+    background: #ededf1;
+    padding: 35px;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-top: 50px;
+}
+
+/* IMAGE SPLIT */
+.split-box {
+    position: relative;
+}
+
+.split-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Button on image */
+.split-btn {
+    position: absolute;
+    bottom: 30px;   /* change to top: 30px if you want top */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 25px;
+    background: linear-gradient(to right, #b76e79, #d4af37);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Optional hover effect */
+.split-btn:hover {
+    background: #c97c7c;
+}
+
+.cakeFlexContainer {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Equal columns */
+.cakeTextBlock,
+.cakeImageBox {
+  flex: 1;
+}
+
+/* Make image fill equal height */
+.cakeImageBox {
+  height: 400px;
+}
+
+.cakeImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .cakeFlexContainer {
+    flex-direction: column;
+  }
+
+  .cakeImageBox {
+    height: 250px;
+  }
+}
+
+
+/* section 5 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: #ffffff;
+}
+
+/* SECTION */
+.cakeSectionWrapper {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #fffaf7, #d68ca0);
+}
+
+/* FLEX CONTAINER */
+.cakeFlexContainer {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* TEXT BLOCK */
+.cakeTextBlock {
+  flex: 1;
+}
+
+.cakeMainHeading {
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #2c2c2c;
+}
+
+.cakeHighlightWord {
+  color: #d4a5a5;
+  font-style: italic;
+}
+
+.cakeDescriptionText {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  max-width: 500px;
+}
+
+/* IMAGE LINK */
+.cakeImageLink {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* IMAGE */
+.cakeDisplayImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.cakeImageLink:hover .cakeDisplayImage {
+  transform: scale(1.08);
+}
+
+/* BUTTON */
+.cakeChatButton {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 24px;
+  background-color: #9c7f7f;
+  color: #ffffff;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.cakeChatButton:hover {
+  background-color: #7f6464;
+}
+
+/* Menu Section */
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .cakeFlexContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cakeMainHeading {
+    font-size: 36px;
+  }
+
+  .cakeDescriptionText {
+    margin: 20px auto;
+  }
+
+  .cakeChatButton {
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+
+/* section 5 */
+
+/* FOOTER */
+.footer-section {
+    background: linear-gradient(to right, #fffaf7, #d68ca0);
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+.footer-section span {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* ================= WEDDING ABOUT SECTION ================= */
+
+.about-wedding-wrapper {
+  background: linear-gradient(to right, #fffaf7, #d68ca0);
+  padding: 80px 20px;
+}
+
+/* IMAGE */
+.about-wedding-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.about-wedding-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.5s;
+}
+
+.about-wedding-image:hover img {
+  transform: scale(1.05);
+}
+
+
+/* CONTENT */
+.about-wedding-content h2 {
+  font-size: 34px;
+  color: #b76e79;
+  margin-bottom: 10px;
+}
+
+.about-line {
+  width: 60px;
+  height: 3px;
+  background: #d4af37;
+  margin: 10px 0 20px;
+}
+
+.about-subtitle {
+  color: #777;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.about-wedding-content p {
+  color: #444;
+  line-height: 1.8;
+}
+
+/* HIGHLIGHTS */
+.about-highlights {
+  margin-top: 20px;
+}
+
+.about-highlights div {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.about-highlights i {
+  color: #d4af37;
+  margin-right: 10px;
+}
+
+/* BUTTON */
+.about-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: linear-gradient(to right, #b76e79, #d4af37);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-wedding-image img {
+    height: 300px;
+  }
+
+  .about-wedding-content h2 {
+    font-size: 26px;
+  }
+}
+
+
+/* 📱 MOBILE 320px */
+@media (max-width: 320px) {
+    .hero-text-center h1 { font-size: 22px; }
+    .split-image-left,
+    .split-image-right { height: 300px; }
+    .chat-popup-container { width: 90%; right: 5%; }
+}
+
+/* 📲 TABLET 768px */
+@media (max-width: 768px) {
+    .hero-text-center h1 { font-size: 28px; }
+    .split-image-left,
+    .split-image-right { height: 400px; }
+}
+
+/* 💻 DESKTOP 992px */
+@media (min-width: 992px) {
+    .hero-text-center h1 { font-size: 36px; }
+}
+
+/* MENU SECTION */
+
+/* ================= MENU ================= */
+.hb-modern-menu-wrapper {
+  background: linear-gradient(to right, #fffaf7, #d68ca0);
+  font-family: 'Poppins', sans-serif;
+}
+
+.hb-modern-menu-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #3b1d14;
+}
+
+.hb-modern-menu-subtitle {
+  color: #777;
+}
+
+/* CARD */
+.hb-modern-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  transition: all 0.4s ease;
+}
+
+.hb-modern-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.2);
+}
+
+.hb-modern-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.hb-modern-content {
+  padding: 18px;
+  text-align: center;
+}
+
+.hb-modern-content h5 {
+  font-weight: 600;
+}
+
+.hb-modern-content p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ICONS */
+.hb-modern-icons {
+  margin: 10px 0;
+}
+
+.hb-modern-icons i {
+  margin: 0 6px;
+  color: #c75b39;
+}
+
+/* PRICE */
+.hb-modern-price {
+  font-weight: bold;
+  color: #b76e79;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+.hb-modern-btn {
+  background: linear-gradient(to right, #b76e79, #d4af37);
+  color: white;
+  border-radius: 30px;
+  padding: 7px 20px;
+}
+
+.hb-modern-btn:hover {
+  background: #a9482b;
+}
+
+/* POPUP */
+.hb-modern-popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.hb-modern-popup-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  animation: hbPop 0.4s ease;
+}
+
+.hb-modern-popup-overlay{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.6);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+}
+
+.hb-modern-popup-card{
+
+    width:400px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+}
+
+.hb-modern-success-icon{
+
+    font-size:50px;
+
+    color:#ff4d6d;
+
+    margin-bottom:15px;
+}
+
+@keyframes hbPop {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.hb-modern-success-icon {
+  font-size: 3rem;
+  color: green;
+}
+
+.hb-modern-close-btn {
+  background: #3b1d14;
+  color: white;
+}
+
+/* ORDER ONLINE SECTION */
+/* ORDER SECTION */
+.hb-order-wrapper {
+  background: linear-gradient(to right, #fffaf7, #d68ca0);
+  font-family: 'Poppins', sans-serif;
+}
+
+.hb-order-title {
+  font-size: 2.3rem;
+  font-weight: 600;
+  color: #3b1d14;
+}
+
+.hb-order-subtitle {
+  color: #777;
+}
+
+.hb-order-img {
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+/* FORM */
+.hb-order-form-box {
+  background: #fff;
+  height: 100%;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hb-order-form-box label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+/* BUTTON */
+.hb-order-btn {
+  background: linear-gradient(to right, #b76e79, #d4af37);
+  color: white;
+  border-radius: 30px;
+}
+
+.hb-order-btn:hover {
+  background: #a9482b;
+}
+
+/* POPUP */
+.hb-order-popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.hb-order-popup-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  animation: hbOrderPop 0.4s ease;
+}
+
+@keyframes hbOrderPop {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.hb-order-success-icon {
+  font-size: 40px;
+  color: green;
+}
+/* Contact Section */
+/* BACKGROUND */
+.hb-ultra-contact-section {
+  background: linear-gradient(135deg, #fff4ee, #ffe0d6);
+  font-family: 'Poppins', sans-serif;
+}
+
+ /* SECTION BACKGROUND */
+.hb-contact-premium-section {
+  background: linear-gradient(to right, #fffaf7, #d68ca0);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* TITLE */
+.hb-contact-premium-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #3b1d14;
+}
+
+.hb-contact-premium-subtitle {
+  color: #777;
+}
+
+/* IMAGE BOX */
+.hb-contact-premium-imagebox {
+  height: 100%;
+  min-height: 400px;
+  border-radius: 20px;
+
+  background-image: url("https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.hb-contact-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 30px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+}
+
+/* FORM BOX */
+.hb-contact-premium-formbox {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* INPUT */
+.hb-input {
+  border-radius: 30px;
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.hb-input:focus {
+  border-color: #c75b39;
+  box-shadow: none;
+}
+
+/* BUTTON */
+.hb-premium-btn {
+  background: linear-gradient(to right, #b76e79, #d4af37);
+  color: white;
+  border-radius: 30px;
+  padding: 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.hb-premium-btn:hover {
+  transform: scale(1.05);
+}
+
+/* INFO */
+.hb-contact-bottom-info div {
+  margin-top: 10px;
+  color: #444;
+}
+
+.hb-contact-bottom-info i {
+  margin-right: 8px;
+  color: #c75b39;
+}
+
+/* POPUP */
+.hb-premium-popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.hb-premium-popup-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  animation: pop 0.4s ease;
+}
+
+.hb-premium-popup-card i {
+  font-size: 40px;
+  color: green;
+}
+
+@keyframes pop {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.hb-map-frame {
+  display: block;
+  width: 90%;
+  margin: 0 auto; /* centers horizontally */
+  height: 300px;
+  border-radius: 20px;
+  border: none;
+}
